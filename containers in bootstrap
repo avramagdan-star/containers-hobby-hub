@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet"
+
+href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css">
+<title>My Hobby Hub</title>
+    </head>
+    <body>
+
+        <div class="container-fluid bg-success test-white p-3 my-3">
+            <h2>Gaming</h2>
+            <p>I love gaming and when i win i amm happy and it is fun an entertaining to game</p>
+        </div>
+
+        <div class="bg-danger text-white border-dark p-3 my-3">
+            <h2>Coding</h2>
+            <p>Coding is fun and cool and you can make anything with coding<p>
+            </div>
+
+            <div class="bg-info text-white border-dark p-4 my-3">
+                
+                <h2>Drawing</h2>
+
+                <p>Drawing is calming and fun to focus on and sometimes its hard andvsometimes its easy</p>
+                </div>
+
+                <div class="bg-warning text-white border border-dark p-3 my-3">
+                    <h2>Sports </h2>
+                    <p>i like playing volleyball and badminton those are both good sports</p>
+                </div>
+
+                <div class="bg-primary text-white border border-dark">
+                    <h2>music</h2>
+                    <p>sometimes i produce music and listen to music and it is calming to listen to music</p>
+                </div>
+
+            <div class="container-fluid bg-dark text white p-3">
+
+ <p>made with bootstrap-my hobby hub</p>
+
+            </div>
+           
+
+                </body>
+                </html>
